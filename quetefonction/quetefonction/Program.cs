@@ -71,6 +71,48 @@
                 return "Légende";
             }
         }
+        // Retourne le plus grand élément du tableau
+        static decimal ButinMax(decimal[] tab)
+        {
+            int i;
+            decimal max = tab[0];
+            for (i = 1; i < tab.Length; i++)
+            {
+                if (tab[i] > max) max = tab[i];
+            }
+            return max;
+        }
+
+        // Retourne le plus petit élément du tableau
+        static decimal ButinMin(decimal[] tab)
+        {
+            int i;
+            decimal min = tab[0];
+            for (i = 1; i < tab.Length; i++)
+            {
+                if (tab[i] < min) min = tab[i];
+            }
+            return min;
+        }
+
+        // Retourne la moyenne des éléments du tableau
+        static decimal MoyenneButin(decimal[] tab)
+        {
+            int i;
+            decimal cumul = 0m;
+            for (i = 0; i < tab.Length; i++)
+            {
+                cumul = cumul + tab[i];
+            }
+            return cumul / tab.Length;
+        }
+
+        static int PvApresSoin(int pv, int soin, int pvMax)
+        {
+            int nouveauxPv = pv + soin;
+            if (nouveauxPv > pvMax) return pvMax;
+            else return nouveauxPv;
+        }
 
         // Programme principal
         static void Main(string[] args)
@@ -127,6 +169,20 @@
 
             // Défi 9 : Affichage du rang du héros
             Console.WriteLine("Rang : " + RangDuHeros(niveau));
+            // EX1 : Défi 10 : Calcul du butin coffre
+            decimal[] butin = { 10.50m, 12m, 16.25m, 8m, 14m, 18.75m };
+            Console.WriteLine("Plus gros butin : {0} couronnes", ButinMax(butin));
+            Console.WriteLine("Plus petit butin : {0} couronnes", ButinMin(butin));
+            Console.WriteLine("Butin moyen : {0} couronnes", MoyenneButin(butin));
+
+            // Défi 11 : Affichage des PV après soin
+            int pvHeros = 40;
+            int i;
+            for (i = 1; i <= 3; i++)
+            {
+                pvHeros = PvApresSoin(pvHeros, 30, 100);
+                Console.WriteLine("Après la potion {0} : {1} PV", i, pvHeros);
+            }
         }
     }
 }
