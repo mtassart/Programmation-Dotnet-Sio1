@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\mtassart\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\quetefonction\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A01A9E5B-D677-412C-8244-4AB062BBC061}|quetefonction\\quetefonction.csproj|c:\\users\\mtassart\\documents\\depots-git\\programmation-dotnet-sio1\\quetefonction\\quetefonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A01A9E5B-D677-412C-8244-4AB062BBC061}|quetefonction\\quetefonction.csproj|solutionrelative:quetefonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A89F9123-CCE8-0FB4-AF4A-F4823A310192}|quetefonction\\quetefonction.csproj|c:\\users\\mtassart\\documents\\depots-git\\programmation-dotnet-sio1\\quetefonction\\quetefonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A89F9123-CCE8-0FB4-AF4A-F4823A310192}|quetefonction\\quetefonction.csproj|solutionrelative:quetefonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "quetefonction\\Program.cs",
               "ToolTip": "C:\\Users\\mtassart\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\quetefonction\\quetefonction\\Program.cs",
               "RelativeToolTip": "quetefonction\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwEkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T15:47:38.521Z",
               "EditorCaption": ""
