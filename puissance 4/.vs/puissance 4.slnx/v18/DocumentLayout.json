@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\mtassart\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\puissance 4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2C8BAC51-F71D-4415-81B1-B69535FDC6DE}|puissance 4\\puissance 4.csproj|c:\\users\\mtassart\\documents\\depots-git\\programmation-dotnet-sio1\\puissance 4\\puissance 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2C8BAC51-F71D-4415-81B1-B69535FDC6DE}|puissance 4\\puissance 4.csproj|solutionrelative:puissance 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3CC72E2D-C431-6E8C-B0CA-F97BDA85C3C2}|puissance 4\\puissance 4.csproj|c:\\users\\mtassart\\documents\\depots-git\\programmation-dotnet-sio1\\puissance 4\\puissance 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC72E2D-C431-6E8C-B0CA-F97BDA85C3C2}|puissance 4\\puissance 4.csproj|solutionrelative:puissance 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,10 +24,11 @@
               "RelativeDocumentMoniker": "puissance 4\\Program.cs",
               "ToolTip": "C:\\Users\\mtassart\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\puissance 4\\puissance 4\\Program.cs",
               "RelativeToolTip": "puissance 4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAALoAAAAAAAAAAAAmwM8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T14:32:29.689Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
